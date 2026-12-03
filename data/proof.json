@@ -1,0 +1,21 @@
+{
+ "network": "Base Sepolia",
+ "chain_id": 84532,
+ "contract_address": "0x2Bb4e4C0C9737F1b10585A405dc308CD8Aa1aB06",
+ "contract_url": "https://sepolia.basescan.org/address/0x2Bb4e4C0C9737F1b10585A405dc308CD8Aa1aB06",
+ "agent_address": "0xB8C9946a978eAeBDE3389b00371AA92292827606",
+ "deploy_tx": "0x27bf7793a7ba394be5545dd9d6e78ba0fe0ee88fc15db52d01bce788c6b3a8d0",
+ "deploy_tx_url": "https://sepolia.basescan.org/tx/0x27bf7793a7ba394be5545dd9d6e78ba0fe0ee88fc15db52d01bce788c6b3a8d0",
+ "decisions": [
+  {
+   "index": 0,
+   "date": "2026-12-03",
+   "brief_hash": "0xa015d10241264cedb09a1ff58d4e106d66bc03fd4260ffae04669289c0456aaf",
+   "summary": "2026-12-03 brief (balanced): MSTRc 20.86%, NFLXc 20.51%, HIMSc 19.69%, CRCLc 19.54%, HOODc 19.4%",
+   "tx": "0x1eaa929bbe3d5dfbe46467b5e4e4f2fa5628eba872f9ffb42bfa6fbc543e2312",
+   "tx_url": "https://sepolia.basescan.org/tx/0x1eaa929bbe3d5dfbe46467b5e4e4f2fa5628eba872f9ffb42bfa6fbc543e2312",
+   "block": 66869585
+  }
+ ],
+ "updated_at": "2026-12-03T11:03:08.846Z"
+}

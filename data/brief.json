@@ -1,0 +1,335 @@
+{
+ "date": "2026-12-03",
+ "generated_at": "2026-12-03T10:55:31.463Z",
+ "agent": "StonkPilot v1 (deterministic)",
+ "universe": {
+  "tokens_live": 236,
+  "source": "https://api.coinbase.com/v1/tokenized-stocks",
+  "verified_block": 65524813
+ },
+ "methodology": "Score = supply depth 35 + supply growth vs previous snapshot 35 + multiplier stability 15 + on-chain supply verification 15. Growth uses real minted-supply change (net demand), not price. No price forecasts.",
+ "picks": [
+  {
+   "symbol": "MSTRc",
+   "name": "Strategy Inc.",
+   "contract_address": "0xb2000000000000000000004884b426556b92883d",
+   "category": "Finance & Crypto",
+   "total_supply": 26443.97804302,
+   "score": {
+    "total": 95.07,
+    "depth": 32.14,
+    "growth": 32.93,
+    "stability": 15,
+    "verify": 15,
+    "growthPct": 16.45,
+    "reasons": [
+     "supply depth 92th pct (26,444 tokens minted)",
+     "supply grew 16.4% since 2026-11-28 (22,709 → 26,444)",
+     "multiplier 1.0000 (no corporate-action adjustment)",
+     "on-chain totalSupply verified on Base mainnet (Δ 0.110%)"
+    ]
+   },
+   "verify": {
+    "onchain_supply": 26472.97804302,
+    "api_supply": 26443.97804302,
+    "diff_pct": 0.10966579972507076,
+    "match": true
+   }
+  },
+  {
+   "symbol": "NFLXc",
+   "name": "Netflix Inc",
+   "contract_address": "0xb20000000000000000000058B8c947e44011dFE6",
+   "category": "Media & Entertainment",
+   "total_supply": 8005.21702433,
+   "score": {
+    "total": 93.54,
+    "depth": 28.82,
+    "growth": 34.72,
+    "stability": 15,
+    "verify": 15,
+    "growthPct": 19.52,
+    "reasons": [
+     "supply depth 82th pct (8,005 tokens minted)",
+     "supply grew 19.5% since 2026-11-28 (6,698 → 8,005)",
+     "multiplier 1.0000 (no corporate-action adjustment)",
+     "on-chain totalSupply verified on Base mainnet (Δ 0.000%)"
+    ]
+   },
+   "verify": {
+    "onchain_supply": 8005.21702433,
+    "api_supply": 8005.21702433,
+    "diff_pct": 0,
+    "match": true
+   }
+  },
+  {
+   "symbol": "HIMSc",
+   "name": "Hims & Hers Health, Inc.",
+   "contract_address": "0xB20000000000000000000043a599976181Bcf336",
+   "category": "Health & Biotech",
+   "total_supply": 20793.14042463,
+   "score": {
+    "total": 89.79,
+    "depth": 31.47,
+    "growth": 28.32,
+    "stability": 15,
+    "verify": 15,
+    "growthPct": 8.54,
+    "reasons": [
+     "supply depth 90th pct (20,793 tokens minted)",
+     "supply grew 8.5% since 2026-11-28 (19,157 → 20,793)",
+     "multiplier 1.0000 (no corporate-action adjustment)",
+     "on-chain totalSupply verified on Base mainnet (Δ 0.000%)"
+    ]
+   },
+   "verify": {
+    "onchain_supply": 20793.14042463,
+    "api_supply": 20793.14042463,
+    "diff_pct": 0,
+    "match": true
+   }
+  },
+  {
+   "symbol": "CRCLc",
+   "name": "Circle Internet Group Inc.",
+   "contract_address": "0xB20000000000000000000019f6E7C675b73C2e4D",
+   "category": "Finance & Crypto",
+   "total_supply": 3839.01009001,
+   "score": {
+    "total": 89.1,
+    "depth": 26.78,
+    "growth": 32.32,
+    "stability": 15,
+    "verify": 15,
+    "growthPct": 15.41,
+    "reasons": [
+     "supply depth 77th pct (3,839 tokens minted)",
+     "supply grew 15.4% since 2026-11-28 (3,326 → 3,839)",
+     "multiplier 1.0000 (no corporate-action adjustment)",
+     "on-chain totalSupply verified on Base mainnet (Δ 0.000%)"
+    ]
+   },
+   "verify": {
+    "onchain_supply": 3839.01009001,
+    "api_supply": 3839.01009001,
+    "diff_pct": 0,
+    "match": true
+   }
+  },
+  {
+   "symbol": "HOODc",
+   "name": "Robinhood Markets, Inc.",
+   "contract_address": "0xb2000000000000000000006F944897540579D3f2",
+   "category": "Finance & Crypto",
+   "total_supply": 5446.95970501,
+   "score": {
+    "total": 88.46,
+    "depth": 27.75,
+    "growth": 30.72,
+    "stability": 15,
+    "verify": 15,
+    "growthPct": 12.66,
+    "reasons": [
+     "supply depth 79th pct (5,447 tokens minted)",
+     "supply grew 12.7% since 2026-11-28 (4,835 → 5,447)",
+     "multiplier 1.0000 (no corporate-action adjustment)",
+     "on-chain totalSupply verified on Base mainnet (Δ 0.000%)"
+    ]
+   },
+   "verify": {
+    "onchain_supply": 5446.95970501,
+    "api_supply": 5446.95970501,
+    "diff_pct": 0,
+    "match": true
+   }
+  },
+  {
+   "symbol": "NVDAc",
+   "name": "NVIDIA Corporation",
+   "contract_address": "0xb20000000000000000000078ee7ce2fE4908108C",
+   "category": "AI & Compute",
+   "total_supply": 74035.27414386,
+   "score": {
+    "total": 86.43,
+    "depth": 35,
+    "growth": 24.43,
+    "stability": 12,
+    "verify": 15,
+    "growthPct": 1.89,
+    "reasons": [
+     "supply depth 100th pct (74,035 tokens minted)",
+     "supply grew 1.9% since 2026-11-28 (72,663 → 74,035)",
+     "multiplier 1.0005 (minor dividend adjustment)",
+     "on-chain totalSupply verified on Base mainnet (Δ 0.034%)"
+    ]
+   },
+   "verify": {
+    "onchain_supply": 74010.28758512,
+    "api_supply": 74035.27414386,
+    "diff_pct": 0.03374953227222556,
+    "match": true
+   }
+  },
+  {
+   "symbol": "SPCXc",
+   "name": "Space Exploration Technologies Corp.",
+   "contract_address": "0xb2000000000000000000007b9fcbd005511aCBd5",
+   "category": "Other",
+   "total_supply": 30453.93444585,
+   "score": {
+    "total": 84.98,
+    "depth": 32.53,
+    "growth": 22.45,
+    "stability": 15,
+    "verify": 15,
+    "growthPct": -1.51,
+    "reasons": [
+     "supply depth 93th pct (30,454 tokens minted)",
+     "supply shrank 1.5% since 2026-11-28 (30,922 → 30,454)",
+     "multiplier 1.0000 (no corporate-action adjustment)",
+     "on-chain totalSupply verified on Base mainnet (Δ 0.000%)"
+    ]
+   },
+   "verify": {
+    "onchain_supply": 30453.93444585,
+    "api_supply": 30453.93444585,
+    "diff_pct": 0,
+    "match": true
+   }
+  },
+  {
+   "symbol": "OPENc",
+   "name": "Opendoor Technologies Inc.",
+   "contract_address": "0xb200000000000000000000259694B27Bf052E7d7",
+   "category": "Other",
+   "total_supply": 19800,
+   "score": {
+    "total": 84.67,
+    "depth": 31.33,
+    "growth": 23.33,
+    "stability": 15,
+    "verify": 15,
+    "growthPct": 0,
+    "reasons": [
+     "supply depth 90th pct (19,800 tokens minted)",
+     "supply grew 0.0% since 2026-11-28 (19,800 → 19,800)",
+     "multiplier 1.0000 (no corporate-action adjustment)",
+     "on-chain totalSupply verified on Base mainnet (Δ 0.000%)"
+    ]
+   },
+   "verify": {
+    "onchain_supply": 19800,
+    "api_supply": 19800,
+    "diff_pct": 0,
+    "match": true
+   }
+  }
+ ],
+ "allocations": {
+  "conservative": [
+   {
+    "symbol": "MSTRc",
+    "name": "Strategy Inc.",
+    "contract_address": "0xb2000000000000000000004884b426556b92883d",
+    "pct": 13.36
+   },
+   {
+    "symbol": "NFLXc",
+    "name": "Netflix Inc",
+    "contract_address": "0xb20000000000000000000058B8c947e44011dFE6",
+    "pct": 13.14
+   },
+   {
+    "symbol": "HIMSc",
+    "name": "Hims & Hers Health, Inc.",
+    "contract_address": "0xB20000000000000000000043a599976181Bcf336",
+    "pct": 12.61
+   },
+   {
+    "symbol": "CRCLc",
+    "name": "Circle Internet Group Inc.",
+    "contract_address": "0xB20000000000000000000019f6E7C675b73C2e4D",
+    "pct": 12.51
+   },
+   {
+    "symbol": "HOODc",
+    "name": "Robinhood Markets, Inc.",
+    "contract_address": "0xb2000000000000000000006F944897540579D3f2",
+    "pct": 12.42
+   },
+   {
+    "symbol": "NVDAc",
+    "name": "NVIDIA Corporation",
+    "contract_address": "0xb20000000000000000000078ee7ce2fE4908108C",
+    "pct": 12.14
+   },
+   {
+    "symbol": "SPCXc",
+    "name": "Space Exploration Technologies Corp.",
+    "contract_address": "0xb2000000000000000000007b9fcbd005511aCBd5",
+    "pct": 11.93
+   },
+   {
+    "symbol": "OPENc",
+    "name": "Opendoor Technologies Inc.",
+    "contract_address": "0xb200000000000000000000259694B27Bf052E7d7",
+    "pct": 11.89
+   }
+  ],
+  "balanced": [
+   {
+    "symbol": "MSTRc",
+    "name": "Strategy Inc.",
+    "contract_address": "0xb2000000000000000000004884b426556b92883d",
+    "pct": 20.86
+   },
+   {
+    "symbol": "NFLXc",
+    "name": "Netflix Inc",
+    "contract_address": "0xb20000000000000000000058B8c947e44011dFE6",
+    "pct": 20.51
+   },
+   {
+    "symbol": "HIMSc",
+    "name": "Hims & Hers Health, Inc.",
+    "contract_address": "0xB20000000000000000000043a599976181Bcf336",
+    "pct": 19.69
+   },
+   {
+    "symbol": "CRCLc",
+    "name": "Circle Internet Group Inc.",
+    "contract_address": "0xB20000000000000000000019f6E7C675b73C2e4D",
+    "pct": 19.54
+   },
+   {
+    "symbol": "HOODc",
+    "name": "Robinhood Markets, Inc.",
+    "contract_address": "0xb2000000000000000000006F944897540579D3f2",
+    "pct": 19.4
+   }
+  ],
+  "aggressive": [
+   {
+    "symbol": "MSTRc",
+    "name": "Strategy Inc.",
+    "contract_address": "0xb2000000000000000000004884b426556b92883d",
+    "pct": 34.15
+   },
+   {
+    "symbol": "NFLXc",
+    "name": "Netflix Inc",
+    "contract_address": "0xb20000000000000000000058B8c947e44011dFE6",
+    "pct": 33.6
+   },
+   {
+    "symbol": "HIMSc",
+    "name": "Hims & Hers Health, Inc.",
+    "contract_address": "0xB20000000000000000000043a599976181Bcf336",
+    "pct": 32.25
+   }
+  ]
+ },
+ "risk_note": "Tokenized stocks carry issuer, custody, liquidity and market risk. Supply growth signals minting demand, not future returns. This brief is an educational simulation — not financial advice, no real trading is offered, and the product is not for US users.",
+ "brief_hash": "0xa015d10241264cedb09a1ff58d4e106d66bc03fd4260ffae04669289c0456aaf"
+}
