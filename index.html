@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>StonkPilot — AI Stock Agent for Tokenized Stocks on Base</title>
+<meta name="description" content="StonkPilot is an autonomous research agent for Base tokenized stocks: it reads live Coinbase Tokenized Stocks data, verifies supply on-chain, publishes a daily brief, and anchors every decision on Base Sepolia. Educational simulation only.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='42' fill='%230052FF'/><path d='M28 62 L44 44 L56 54 L72 34' stroke='white' stroke-width='8' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="#top">
+      <svg width="30" height="30" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="42" fill="#0052FF"/><path d="M28 62 L44 44 L56 54 L72 34" stroke="white" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>StonkPilot</span>
+    </a>
+    <nav>
+      <a href="#brief">Today's Brief</a>
+      <a href="#simulator">Simulator</a>
+      <a href="#universe">Token Universe</a>
+      <a href="#proof">On-chain Proof</a>
+      <a href="#method">Methodology</a>
+      <a href="#buildlog">Build Log</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top" class="wrap">
+  <section class="hero">
+    <p class="eyebrow">Base Stocks Maxxing Season · Agentic Stock Finance</p>
+    <h1>An AI agent that researches tokenized stocks on Base — and proves every call on-chain.</h1>
+    <p class="lede">StonkPilot reads the live Coinbase Tokenized Stocks API, measures real minted-supply demand, verifies supply directly against Base mainnet, publishes a scored daily brief, and anchors a hash of that brief in a Base Sepolia contract. No price predictions, no invented numbers — every figure traces to the API or an RPC read.</p>
+    <div class="stat-grid" id="hero-stats">
+      <div class="stat"><span class="stat-num" id="stat-tokens">…</span><span class="stat-label">live tokenized stocks tracked</span></div>
+      <div class="stat"><span class="stat-num" id="stat-brief-date">…</span><span class="stat-label">latest agent brief</span></div>
+      <div class="stat"><span class="stat-num" id="stat-decisions">…</span><span class="stat-label">decisions anchored on Base Sepolia</span></div>
+      <div class="stat"><span class="stat-num" id="stat-verified">…</span><span class="stat-label">top-pick supplies verified on-chain</span></div>
+    </div>
+    <div class="notice">
+      <strong>Educational simulation only.</strong> StonkPilot does not offer trading, brokerage, or financial advice, and is not for US users. Tokenized stocks carry issuer, custody, liquidity and market risk. Paper allocations below are simulations, not orders.
+    </div>
+  </section>
+
+  <section id="brief">
+    <h2>Today's Agent Brief <span class="h2-sub" id="brief-date"></span></h2>
+    <p class="section-lede" id="brief-meta">Loading the latest brief…</p>
+    <div id="picks" class="picks"></div>
+    <div class="hash-box">
+      <span>Brief SHA-256 (anchored on-chain):</span>
+      <code id="brief-hash">…</code>
+      <span id="anchor-status" class="anchor-status"></span>
+    </div>
+  </section>
+
+  <section id="simulator">
+    <h2>Paper Portfolio Simulator</h2>
+    <p class="section-lede">Apply the agent's allocation to a hypothetical amount. This is a simulation with exact cent rounding — no orders are placed and no wallet is connected.</p>
+    <div class="sim-controls">
+      <label>Hypothetical amount (USD)
+        <input type="number" id="sim-amount" value="1000" min="1" step="any">
+      </label>
+      <div class="profile-group" role="group" aria-label="Risk profile">
+        <button data-profile="conservative">Conservative · top 8</button>
+        <button data-profile="balanced" class="active">Balanced · top 5</button>
+        <button data-profile="aggressive">Aggressive · top 3</button>
+      </div>
+    </div>
+    <div id="sim-output"></div>
+  </section>
+
+  <section id="universe">
+    <h2>Token Universe</h2>
+    <p class="section-lede" id="universe-meta">Loading token data…</p>
+    <div class="table-controls">
+      <input type="search" id="token-search" placeholder="Search symbol or company…">
+      <select id="token-category"><option value="">All categories</option></select>
+      <select id="token-sort">
+        <option value="supply">Sort: supply (high → low)</option>
+        <option value="growth">Sort: supply growth (high → low)</option>
+        <option value="symbol">Sort: symbol A–Z</option>
+      </select>
+    </div>
+    <div class="table-scroll">
+      <table id="token-table">
+        <thead><tr>
+          <th>Token</th><th>Company</th><th>Category</th><th class="num">Minted supply</th>
+          <th class="num">Growth vs prev. snapshot</th><th>Multiplier</th><th>On-chain check</th><th>Contract</th>
+        </tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <p class="fineprint">Supply figures: Coinbase Tokenized Stocks API snapshot (timestamp above). “Verify” reads <code>totalSupply()</code> live from Base mainnet via public RPC and compares — try it on any row.</p>
+  </section>
+
+  <section id="proof">
+    <h2>On-chain Proof — Base Sepolia</h2>
+    <p class="section-lede">Every brief is hashed and anchored in the <code>AgentDecisionLog</code> contract, so a brief can't be quietly edited after the fact. The panel below reads the contract live from Base Sepolia.</p>
+    <div id="proof-panel">Loading proof…</div>
+  </section>
+
+  <section id="method">
+    <h2>Methodology — how the agent scores</h2>
+    <p class="section-lede">The agent is deterministic: same data in, same brief out. Scores are 0–100 from four published components. There is no price forecasting — the agent measures minted-supply demand and data integrity, then explains itself.</p>
+    <div class="method-grid">
+      <div class="method-card"><h3>Supply depth · 35 pts</h3><p>Log-scale percentile of minted supply across all live tokens. Deeper minted supply = more capital already committed to that name on Base.</p></div>
+      <div class="method-card"><h3>Supply growth · 35 pts</h3><p>Change in minted supply vs the previous snapshot (real net minting/redemption). Growth is demand you can count, unlike sentiment. Tokens listed after the previous snapshot score a discounted 14/35 until they have history.</p></div>
+      <div class="method-card"><h3>Multiplier stability · 15 pts</h3><p>B20 tokens carry a share-to-token multiplier. 1.0000 scores full marks; dividend adjustments score 12; large corporate actions (e.g. splits) score 8 and are flagged in the rationale.</p></div>
+      <div class="method-card"><h3>On-chain verification · 15 pts</h3><p>The agent reads <code>totalSupply()</code> from Base mainnet for top candidates and compares with the API. A match within 0.5% scores 15; a mismatch scores 0 and is flagged. Unverified tokens score 7.</p></div>
+    </div>
+    <p class="fineprint">Allocation: score-weighted across the top picks, capped per profile (Conservative 20% · Balanced 30% · Aggressive 45%), floored, then renormalized to exactly 100%. The full agent is open source in this repo (<code>agent/run-agent.mjs</code>) — rerun it and you get the same brief from the same data.</p>
+    <div class="notice" id="risk-note"></div>
+  </section>
+
+  <section id="buildlog">
+    <h2>Build Log</h2>
+    <p class="section-lede">Built in public for the Base Stocks Maxxing Season. X posts will be linked here as they go out.</p>
+    <ol class="buildlog" id="buildlog-list"></ol>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p>StonkPilot — open-source research agent for Base tokenized stocks. Data: <a href="https://api.coinbase.com/v1/tokenized-stocks">Coinbase Tokenized Stocks API</a> · Chain reads: Base mainnet + Base Sepolia public RPCs · Contracts: BaseScan.</p>
+  <p class="fineprint">Not financial advice. Not an offer to buy, sell, or trade any security or tokenized stock. Not for US users. Tokenized stocks are issued by third parties; StonkPilot is not affiliated with Coinbase, Base, or any listed company. MIT licensed.</p>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

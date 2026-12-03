@@ -1,0 +1,26 @@
+{
+  "name": "stonkpilot-base",
+  "version": "1.0.0",
+  "description": "StonkPilot — autonomous research agent for Base tokenized stocks: live API data, on-chain supply verification, daily briefs anchored on Base Sepolia.",
+  "main": "index.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "test": "node --test test/simulator.test.mjs",
+    "agent": "node agent/run-agent.mjs",
+    "deploy": "node scripts/deploy.mjs",
+    "daily": "node scripts/daily.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "ethers": "^6.17.0",
+    "solc": "^0.8.28"
+  },
+  "type": "module",
+  "devDependencies": {
+    "playwright": "^1.65.2"
+  }
+}
