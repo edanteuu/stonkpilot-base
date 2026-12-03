@@ -1,0 +1,9 @@
+node_modules/
+.env
+.env.*
+*.key
+*private*key*
+*wallet*.json
+daily.log
+shots/
+.DS_Store
