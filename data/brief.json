@@ -1,226 +1,226 @@
 {
- "date": "2026-12-04",
- "generated_at": "2026-12-04T00:57:44.977Z",
+ "date": "2026-12-05",
+ "generated_at": "2026-12-05T00:57:57.294Z",
  "agent": "StonkPilot v1 (deterministic)",
  "universe": {
   "tokens_live": 236,
   "source": "https://api.coinbase.com/v1/tokenized-stocks",
-  "verified_block": 65777482
+  "verified_block": 66209585
  },
  "methodology": "Score = supply depth 35 + supply growth vs previous snapshot 35 + multiplier stability 15 + on-chain supply verification 15. Growth uses real minted-supply change (net demand), not price. No price forecasts.",
  "picks": [
   {
-   "symbol": "NVDAc",
-   "name": "NVIDIA Corporation",
-   "contract_address": "0xb20000000000000000000078ee7ce2fE4908108C",
-   "category": "AI & Compute",
-   "total_supply": 75233.62950091,
+   "symbol": "PLUGc",
+   "name": "Plug Power Inc.",
+   "contract_address": "0xB200000000000000000000C6dbAe193C95C4E056",
+   "category": "Energy & Industrials",
+   "total_supply": 20200,
    "score": {
-    "total": 86.28,
-    "depth": 35,
-    "growth": 24.28,
-    "stability": 12,
+    "total": 96.2,
+    "depth": 31.2,
+    "growth": 35,
+    "stability": 15,
     "verify": 15,
-    "growthPct": 1.62,
+    "growthPct": 1088.24,
     "reasons": [
-     "supply depth 100th percentile (75,234 tokens minted)",
-     "supply grew 1.6% since 2026-12-03 (74,035 → 75,234)",
-     "multiplier 1.0005 (minor dividend adjustment)",
+     "supply depth 89th percentile (20,200 tokens minted)",
+     "supply grew 1088.2% since 2026-12-04 (1,700 → 20,200)",
+     "multiplier 1.0000 (no corporate-action adjustment)",
      "on-chain totalSupply verified on Base mainnet (Δ 0.000%)"
     ]
    },
    "verify": {
-    "onchain_supply": 75233.62950091,
-    "api_supply": 75233.62950091,
+    "onchain_supply": 20200,
+    "api_supply": 20200,
     "diff_pct": 0,
     "match": true
    }
   },
   {
-   "symbol": "SPCXc",
-   "name": "Space Exploration Technologies Corp.",
-   "contract_address": "0xb2000000000000000000007b9fcbd005511aCBd5",
+   "symbol": "WOOFc",
+   "name": "Petco Health and Wellness Company, Inc.",
+   "contract_address": "0xB200000000000000000000b5e07d13B2D68D60Dd",
    "category": "Other",
-   "total_supply": 30204.40648663,
+   "total_supply": 10100,
    "score": {
-    "total": 85.32,
-    "depth": 32.47,
-    "growth": 22.86,
+    "total": 94.28,
+    "depth": 29.28,
+    "growth": 35,
     "stability": 15,
     "verify": 15,
-    "growthPct": -0.82,
+    "growthPct": 1074.42,
     "reasons": [
-     "supply depth 93rd percentile (30,204 tokens minted)",
-     "supply shrank 0.8% since 2026-12-03 (30,454 → 30,204)",
+     "supply depth 84th percentile (10,100 tokens minted)",
+     "supply grew 1074.4% since 2026-12-04 (860.00 → 10,100)",
      "multiplier 1.0000 (no corporate-action adjustment)",
      "on-chain totalSupply verified on Base mainnet (Δ 0.000%)"
     ]
    },
    "verify": {
-    "onchain_supply": 30204.40648663,
-    "api_supply": 30204.40648663,
+    "onchain_supply": 10100,
+    "api_supply": 10100,
     "diff_pct": 0,
     "match": true
    }
   },
   {
-   "symbol": "MSTRc",
-   "name": "Strategy Inc.",
-   "contract_address": "0xb2000000000000000000004884b426556b92883d",
-   "category": "Finance & Crypto",
-   "total_supply": 26338.97804302,
-   "score": {
-    "total": 85.19,
-    "depth": 32.09,
-    "growth": 23.1,
-    "stability": 15,
-    "verify": 15,
-    "growthPct": -0.4,
-    "reasons": [
-     "supply depth 92nd percentile (26,339 tokens minted)",
-     "supply shrank 0.4% since 2026-12-03 (26,444 → 26,339)",
-     "multiplier 1.0000 (no corporate-action adjustment)",
-     "on-chain totalSupply verified on Base mainnet (Δ 0.000%)"
-    ]
-   },
-   "verify": {
-    "onchain_supply": 26338.97804302,
-    "api_supply": 26338.97804302,
-    "diff_pct": 0,
-    "match": true
-   }
-  },
-  {
-   "symbol": "AMZNc",
-   "name": "Amazon.com Inc.",
-   "contract_address": "0xb200000000000000000000d9192b6B456483C2E8",
-   "category": "AI & Compute",
-   "total_supply": 9204.50295316,
-   "score": {
-    "total": 84.99,
-    "depth": 29.17,
-    "growth": 25.82,
-    "stability": 15,
-    "verify": 15,
-    "growthPct": 4.26,
-    "reasons": [
-     "supply depth 83rd percentile (9,205 tokens minted)",
-     "supply grew 4.3% since 2026-12-03 (8,829 → 9,205)",
-     "multiplier 1.0000 (no corporate-action adjustment)",
-     "on-chain totalSupply verified on Base mainnet (Δ 0.000%)"
-    ]
-   },
-   "verify": {
-    "onchain_supply": 9204.50295316,
-    "api_supply": 9204.50295316,
-    "diff_pct": 0,
-    "match": true
-   }
-  },
-  {
-   "symbol": "OPENc",
-   "name": "Opendoor Technologies Inc.",
-   "contract_address": "0xb200000000000000000000259694B27Bf052E7d7",
+   "symbol": "DNUTc",
+   "name": "Krispy Kreme, Inc.",
+   "contract_address": "0xB2000000000000000000005c41b0018612629072",
    "category": "Other",
-   "total_supply": 19800,
+   "total_supply": 7740,
    "score": {
-    "total": 84.63,
-    "depth": 31.29,
-    "growth": 23.33,
+    "total": 93.55,
+    "depth": 28.55,
+    "growth": 35,
     "stability": 15,
     "verify": 15,
-    "growthPct": 0,
+    "growthPct": 1090.77,
     "reasons": [
-     "supply depth 89th percentile (19,800 tokens minted)",
-     "supply grew 0.0% since 2026-12-03 (19,800 → 19,800)",
+     "supply depth 82nd percentile (7,740 tokens minted)",
+     "supply grew 1090.8% since 2026-12-04 (650.00 → 7,740)",
      "multiplier 1.0000 (no corporate-action adjustment)",
      "on-chain totalSupply verified on Base mainnet (Δ 0.000%)"
     ]
    },
    "verify": {
-    "onchain_supply": 19800,
-    "api_supply": 19800,
+    "onchain_supply": 7740,
+    "api_supply": 7740,
     "diff_pct": 0,
     "match": true
    }
   },
   {
-   "symbol": "ANTc",
-   "name": "Anthropic, PBC",
-   "contract_address": "0xb20000000000000000000016e38FD364d271Ba28",
-   "category": "AI & Compute",
-   "total_supply": 11425.58099715,
+   "symbol": "QSc",
+   "name": "QuantumScape Corporation",
+   "contract_address": "0xb200000000000000000000bD938fa95e3E20c5A1",
+   "category": "Other",
+   "total_supply": 7540,
    "score": {
-    "total": 84.21,
-    "depth": 29.77,
-    "growth": 24.44,
+    "total": 93.48,
+    "depth": 28.48,
+    "growth": 35,
     "stability": 15,
     "verify": 15,
-    "growthPct": 1.89,
+    "growthPct": 1078.13,
     "reasons": [
-     "supply depth 85th percentile (11,426 tokens minted)",
-     "supply grew 1.9% since 2026-12-03 (11,213 → 11,426)",
+     "supply depth 81st percentile (7,540 tokens minted)",
+     "supply grew 1078.1% since 2026-12-04 (640.00 → 7,540)",
      "multiplier 1.0000 (no corporate-action adjustment)",
      "on-chain totalSupply verified on Base mainnet (Δ 0.000%)"
     ]
    },
    "verify": {
-    "onchain_supply": 11425.58099715,
-    "api_supply": 11425.58099715,
+    "onchain_supply": 7540,
+    "api_supply": 7540,
     "diff_pct": 0,
     "match": true
    }
   },
   {
-   "symbol": "NIOc",
-   "name": "NIO Inc.",
-   "contract_address": "0xb2000000000000000000002D2B5dc53c61f1bA06",
-   "category": "EV & Mobility",
-   "total_supply": 15319,
+   "symbol": "ACHRc",
+   "name": "Archer Aviation Inc.",
+   "contract_address": "0xb2000000000000000000008a494D531D88cF55d6",
+   "category": "Other",
+   "total_supply": 7240,
    "score": {
-    "total": 83.92,
-    "depth": 30.58,
-    "growth": 23.33,
+    "total": 93.36,
+    "depth": 28.36,
+    "growth": 35,
     "stability": 15,
     "verify": 15,
-    "growthPct": 0,
+    "growthPct": 1170.18,
     "reasons": [
-     "supply depth 87th percentile (15,319 tokens minted)",
-     "supply grew 0.0% since 2026-12-03 (15,319 → 15,319)",
+     "supply depth 81st percentile (7,240 tokens minted)",
+     "supply grew 1170.2% since 2026-12-04 (570.00 → 7,240)",
      "multiplier 1.0000 (no corporate-action adjustment)",
      "on-chain totalSupply verified on Base mainnet (Δ 0.000%)"
     ]
    },
    "verify": {
-    "onchain_supply": 15319,
-    "api_supply": 15319,
+    "onchain_supply": 7240,
+    "api_supply": 7240,
     "diff_pct": 0,
     "match": true
    }
   },
   {
-   "symbol": "NFLXc",
-   "name": "Netflix Inc",
-   "contract_address": "0xb20000000000000000000058B8c947e44011dFE6",
+   "symbol": "RUMc",
+   "name": "RUM Group Inc.",
+   "contract_address": "0xb2000000000000000000000F28146Eb28ea2835B",
+   "category": "Other",
+   "total_supply": 6080,
+   "score": {
+    "total": 92.88,
+    "depth": 27.88,
+    "growth": 35,
+    "stability": 15,
+    "verify": 15,
+    "growthPct": 1166.67,
+    "reasons": [
+     "supply depth 80th percentile (6,080 tokens minted)",
+     "supply grew 1166.7% since 2026-12-04 (480.00 → 6,080)",
+     "multiplier 1.0000 (no corporate-action adjustment)",
+     "on-chain totalSupply verified on Base mainnet (Δ 0.000%)"
+    ]
+   },
+   "verify": {
+    "onchain_supply": 6080,
+    "api_supply": 6080,
+    "diff_pct": 0,
+    "match": true
+   }
+  },
+  {
+   "symbol": "FLNCc",
+   "name": "Fluence Energy, Inc.",
+   "contract_address": "0xB200000000000000000000695b10DD3E1B0EA070",
+   "category": "Other",
+   "total_supply": 4780,
+   "score": {
+    "total": 92.22,
+    "depth": 27.22,
+    "growth": 35,
+    "stability": 15,
+    "verify": 15,
+    "growthPct": 1305.88,
+    "reasons": [
+     "supply depth 78th percentile (4,780 tokens minted)",
+     "supply grew 1305.9% since 2026-12-04 (340.00 → 4,780)",
+     "multiplier 1.0000 (no corporate-action adjustment)",
+     "on-chain totalSupply verified on Base mainnet (Δ 0.000%)"
+    ]
+   },
+   "verify": {
+    "onchain_supply": 4780,
+    "api_supply": 4780,
+    "diff_pct": 0,
+    "match": true
+   }
+  },
+  {
+   "symbol": "SNAPc",
+   "name": "Snap Inc.",
+   "contract_address": "0xb2000000000000000000003F265aB1f74Dd89AC0",
    "category": "Media & Entertainment",
-   "total_supply": 8230.14307028,
+   "total_supply": 4640,
    "score": {
-    "total": 83.83,
-    "depth": 28.86,
-    "growth": 24.97,
+    "total": 92.14,
+    "depth": 27.14,
+    "growth": 35,
     "stability": 15,
     "verify": 15,
-    "growthPct": 2.81,
+    "growthPct": 1264.71,
     "reasons": [
-     "supply depth 82nd percentile (8,230 tokens minted)",
-     "supply grew 2.8% since 2026-12-03 (8,005 → 8,230)",
+     "supply depth 78th percentile (4,640 tokens minted)",
+     "supply grew 1264.7% since 2026-12-04 (340.00 → 4,640)",
      "multiplier 1.0000 (no corporate-action adjustment)",
      "on-chain totalSupply verified on Base mainnet (Δ 0.000%)"
     ]
    },
    "verify": {
-    "onchain_supply": 8230.14307028,
-    "api_supply": 8230.14307028,
+    "onchain_supply": 4640,
+    "api_supply": 4640,
     "diff_pct": 0,
     "match": true
    }
@@ -229,107 +229,107 @@
  "allocations": {
   "conservative": [
    {
-    "symbol": "NVDAc",
-    "name": "NVIDIA Corporation",
-    "contract_address": "0xb20000000000000000000078ee7ce2fE4908108C",
-    "pct": 12.71
+    "symbol": "PLUGc",
+    "name": "Plug Power Inc.",
+    "contract_address": "0xB200000000000000000000C6dbAe193C95C4E056",
+    "pct": 12.85
    },
    {
-    "symbol": "SPCXc",
-    "name": "Space Exploration Technologies Corp.",
-    "contract_address": "0xb2000000000000000000007b9fcbd005511aCBd5",
-    "pct": 12.58
+    "symbol": "WOOFc",
+    "name": "Petco Health and Wellness Company, Inc.",
+    "contract_address": "0xB200000000000000000000b5e07d13B2D68D60Dd",
+    "pct": 12.6
    },
    {
-    "symbol": "MSTRc",
-    "name": "Strategy Inc.",
-    "contract_address": "0xb2000000000000000000004884b426556b92883d",
-    "pct": 12.56
+    "symbol": "DNUTc",
+    "name": "Krispy Kreme, Inc.",
+    "contract_address": "0xB2000000000000000000005c41b0018612629072",
+    "pct": 12.5
    },
    {
-    "symbol": "AMZNc",
-    "name": "Amazon.com Inc.",
-    "contract_address": "0xb200000000000000000000d9192b6B456483C2E8",
-    "pct": 12.53
+    "symbol": "QSc",
+    "name": "QuantumScape Corporation",
+    "contract_address": "0xb200000000000000000000bD938fa95e3E20c5A1",
+    "pct": 12.5
    },
    {
-    "symbol": "OPENc",
-    "name": "Opendoor Technologies Inc.",
-    "contract_address": "0xb200000000000000000000259694B27Bf052E7d7",
+    "symbol": "ACHRc",
+    "name": "Archer Aviation Inc.",
+    "contract_address": "0xb2000000000000000000008a494D531D88cF55d6",
     "pct": 12.48
    },
    {
-    "symbol": "ANTc",
-    "name": "Anthropic, PBC",
-    "contract_address": "0xb20000000000000000000016e38FD364d271Ba28",
-    "pct": 12.41
+    "symbol": "RUMc",
+    "name": "RUM Group Inc.",
+    "contract_address": "0xb2000000000000000000000F28146Eb28ea2835B",
+    "pct": 12.42
    },
    {
-    "symbol": "NIOc",
-    "name": "NIO Inc.",
-    "contract_address": "0xb2000000000000000000002D2B5dc53c61f1bA06",
-    "pct": 12.37
+    "symbol": "FLNCc",
+    "name": "Fluence Energy, Inc.",
+    "contract_address": "0xB200000000000000000000695b10DD3E1B0EA070",
+    "pct": 12.33
    },
    {
-    "symbol": "NFLXc",
-    "name": "Netflix Inc",
-    "contract_address": "0xb20000000000000000000058B8c947e44011dFE6",
-    "pct": 12.36
+    "symbol": "SNAPc",
+    "name": "Snap Inc.",
+    "contract_address": "0xb2000000000000000000003F265aB1f74Dd89AC0",
+    "pct": 12.32
    }
   ],
   "balanced": [
    {
-    "symbol": "NVDAc",
-    "name": "NVIDIA Corporation",
-    "contract_address": "0xb20000000000000000000078ee7ce2fE4908108C",
-    "pct": 20.23
+    "symbol": "PLUGc",
+    "name": "Plug Power Inc.",
+    "contract_address": "0xB200000000000000000000C6dbAe193C95C4E056",
+    "pct": 20.43
    },
    {
-    "symbol": "SPCXc",
-    "name": "Space Exploration Technologies Corp.",
-    "contract_address": "0xb2000000000000000000007b9fcbd005511aCBd5",
-    "pct": 20.01
+    "symbol": "WOOFc",
+    "name": "Petco Health and Wellness Company, Inc.",
+    "contract_address": "0xB200000000000000000000b5e07d13B2D68D60Dd",
+    "pct": 20.02
    },
    {
-    "symbol": "MSTRc",
-    "name": "Strategy Inc.",
-    "contract_address": "0xb2000000000000000000004884b426556b92883d",
-    "pct": 19.98
+    "symbol": "DNUTc",
+    "name": "Krispy Kreme, Inc.",
+    "contract_address": "0xB2000000000000000000005c41b0018612629072",
+    "pct": 19.87
    },
    {
-    "symbol": "AMZNc",
-    "name": "Amazon.com Inc.",
-    "contract_address": "0xb200000000000000000000d9192b6B456483C2E8",
-    "pct": 19.93
-   },
-   {
-    "symbol": "OPENc",
-    "name": "Opendoor Technologies Inc.",
-    "contract_address": "0xb200000000000000000000259694B27Bf052E7d7",
+    "symbol": "QSc",
+    "name": "QuantumScape Corporation",
+    "contract_address": "0xb200000000000000000000bD938fa95e3E20c5A1",
     "pct": 19.85
+   },
+   {
+    "symbol": "ACHRc",
+    "name": "Archer Aviation Inc.",
+    "contract_address": "0xb2000000000000000000008a494D531D88cF55d6",
+    "pct": 19.83
    }
   ],
   "aggressive": [
    {
-    "symbol": "NVDAc",
-    "name": "NVIDIA Corporation",
-    "contract_address": "0xb20000000000000000000078ee7ce2fE4908108C",
-    "pct": 33.6
+    "symbol": "PLUGc",
+    "name": "Plug Power Inc.",
+    "contract_address": "0xB200000000000000000000C6dbAe193C95C4E056",
+    "pct": 33.87
    },
    {
-    "symbol": "SPCXc",
-    "name": "Space Exploration Technologies Corp.",
-    "contract_address": "0xb2000000000000000000007b9fcbd005511aCBd5",
-    "pct": 33.23
+    "symbol": "WOOFc",
+    "name": "Petco Health and Wellness Company, Inc.",
+    "contract_address": "0xB200000000000000000000b5e07d13B2D68D60Dd",
+    "pct": 33.19
    },
    {
-    "symbol": "MSTRc",
-    "name": "Strategy Inc.",
-    "contract_address": "0xb2000000000000000000004884b426556b92883d",
-    "pct": 33.17
+    "symbol": "DNUTc",
+    "name": "Krispy Kreme, Inc.",
+    "contract_address": "0xB2000000000000000000005c41b0018612629072",
+    "pct": 32.94
    }
   ]
  },
  "risk_note": "Tokenized stocks carry issuer, custody, liquidity and market risk. Supply growth signals minting demand, not future returns. This brief is an educational simulation — not financial advice, no real trading is offered, and the product is not for US users.",
- "brief_hash": "0x7bc42df12a20902c077fd89fbeb1aa0916589c3447782ee915d836c9fe069676"
+ "brief_hash": "0x97ebcdd7dc13165178d33d981824fe323a03ae56aa298dbaca95e0d454c345e8"
 }
