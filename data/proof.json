@@ -15,7 +15,25 @@
    "tx": "0x1eaa929bbe3d5dfbe46467b5e4e4f2fa5628eba872f9ffb42bfa6fbc543e2312",
    "tx_url": "https://sepolia.basescan.org/tx/0x1eaa929bbe3d5dfbe46467b5e4e4f2fa5628eba872f9ffb42bfa6fbc543e2312",
    "block": 66869585
+  },
+  {
+   "index": 1,
+   "date": "2026-12-04",
+   "brief_hash": "0x7bc42df12a20902c077fd89fbeb1aa0916589c3447782ee915d836c9fe069676",
+   "summary": "2026-12-04 brief (balanced): NVDAc 20.23%, SPCXc 20.01%, MSTRc 19.98%, AMZNc 19.93%, OPENc 19.85%",
+   "tx": "0x2a15778a1e83b8a4ac0c165e2676027359c459020c87372a61df414fa8062d41",
+   "tx_url": "https://sepolia.basescan.org/tx/0x2a15778a1e83b8a4ac0c165e2676027359c459020c87372a61df414fa8062d41",
+   "block": 67120108
+  },
+  {
+   "index": 2,
+   "date": "2026-12-05",
+   "brief_hash": "0x97ebcdd7dc13165178d33d981824fe323a03ae56aa298dbaca95e0d454c345e8",
+   "summary": "2026-12-05 brief (balanced): PLUGc 20.43%, WOOFc 20.02%, DNUTc 19.87%, QSc 19.85%, ACHRc 19.83%",
+   "tx": "0xb2cba90b73db1a047abcaf364af45dcc29cf4319a0272ace793e2cff63dc052f",
+   "tx_url": "https://sepolia.basescan.org/tx/0xb2cba90b73db1a047abcaf364af45dcc29cf4319a0272ace793e2cff63dc052f",
+   "block": 67553184
   }
  ],
- "updated_at": "2026-12-03T11:03:08.846Z"
+ "updated_at": "2026-12-05T01:01:44.412Z"
 }
