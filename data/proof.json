@@ -33,7 +33,16 @@
    "tx": "0xb2cba90b73db1a047abcaf364af45dcc29cf4319a0272ace793e2cff63dc052f",
    "tx_url": "https://sepolia.basescan.org/tx/0xb2cba90b73db1a047abcaf364af45dcc29cf4319a0272ace793e2cff63dc052f",
    "block": 67553184
+  },
+  {
+   "index": 3,
+   "date": "2026-12-06",
+   "brief_hash": "0xca18a3c35651fadc0fb39d3055e08e5dbfc9b5eb81d8004e8c564543e96af5d1",
+   "summary": "2026-12-06 brief (balanced): SPCXc 20.19%, NVDAc 20.05%, MSTRc 20.02%, PLUGc 19.87%, HIMSc 19.87%",
+   "tx": "0xcb92848f75355bf74e7950e877f8ce91e197608d78a3b98c81b6aff5baa4afb9",
+   "tx_url": "https://sepolia.basescan.org/tx/0xcb92848f75355bf74e7950e877f8ce91e197608d78a3b98c81b6aff5baa4afb9",
+   "block": 67984266
   }
  ],
- "updated_at": "2026-12-05T01:01:44.412Z"
+ "updated_at": "2026-12-06T00:58:45.993Z"
 }
